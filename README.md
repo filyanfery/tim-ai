@@ -6,15 +6,27 @@ Tim bawaan: **Proyek Konstruksi** (9 agen) dan **Tim Perangkat Lunak** (7 agen).
 
 Cara memakai, jenis dokumen yang didukung, dan batas keamanannya ada di [BACA-DULU.md](BACA-DULU.md).
 
+## Mengunduh
+
+**[Unduh Tim AI untuk Windows](https://github.com/filyanfery/tim-ai/releases/latest/download/Tim-AI-windows-x64.zip)** (ZIP, sekitar 150 MB, Windows 64-bit)
+
+1. Klik kanan file ZIP, pilih **Extract All**.
+2. Buka folder **Tim AI**, lalu klik dua kali **Tim AI.exe**.
+3. Bila Windows menampilkan "Windows protected your PC", itu karena aplikasi ini belum bertanda tangan digital. Klik **More info**, lalu **Run anyway** bila kamu memercayai sumbernya.
+
+Aplikasi menyimpan susunan tim dan hasil kerja di `Documents\Tim-AI`.
+
 ## Yang dibutuhkan
 
-- Windows dan Node.js 22 atau lebih baru
-- Claude Code, Codex, atau OpenCode yang sudah login, sesuai mesin yang dipakai agennya
-- Untuk dokumen proyek: Python dengan `python-docx`, `openpyxl`, `PyMuPDF`, `ezdxf`, `reportlab`, `python-pptx`, dan `Pillow`; Microsoft Office; AutoCAD untuk file DWG
+- Mesin AI yang sudah terpasang dan login dengan akunmu sendiri: Claude Code, Codex, atau OpenCode. Tim Proyek Konstruksi memakai Claude Code dan Codex; mesin tiap agen bisa diganti di **Atur tim**. Pemakaiannya memotong kuota akunmu.
+- Untuk membaca dan membuat dokumen: Python, lalu `pip install python-docx openpyxl PyMuPDF ezdxf reportlab python-pptx Pillow`
+- Microsoft Office untuk menghitung ulang Excel dan membuka format lama; AutoCAD untuk file DWG
 
-## Memasang
+Hasil tim adalah draf. Perhitungan struktur, gambar, dan dokumen K3 harus diperiksa tenaga ahli yang berwenang.
 
-Taruh folder ini di `Documents\Tim-AI`, lalu jalankan:
+## Memasang dari kode
+
+Perlu Node.js 22 atau lebih baru. Taruh folder ini di `Documents\Tim-AI`, lalu jalankan:
 
 ```
 npm install
